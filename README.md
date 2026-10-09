@@ -99,8 +99,14 @@
 <tr>
 <td align="center"><img src="https://cdn.simpleicons.org/kotlin/7F52FF" width="55" height="55" alt="Kotlin"/></td>
 <td><b>Quiz It</b></td>
-<td>An Android app that turns your study notes into practice questions. It integrates an external API to automatically generate true/false questions, multiple-choice questions, and short-answer prompts, making revision faster and more interactive</td>
+<td>An Android app that turns your study notes into true/false, multiple-choice and short-answer practice questions using an external API</td>
 <td>Kotlin, API Integration</td>
+</tr>
+<tr>
+<td align="center"><img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="55" height="55" alt="Streamlit"/></td>
+<td><b>Cinemate</b></td>
+<td>A machine learning movie recommender that suggests films based on the movies you've watched, using NLP and text vectorization</td>
+<td>Python, Streamlit, scikit-learn, Pandas</td>
 </tr>
 </table>
 
