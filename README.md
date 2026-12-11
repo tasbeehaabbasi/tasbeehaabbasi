@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=34&duration=1&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&height=60&repeat=false&lines=Tasbeeha+Moeed+Abbasi" alt="Tasbeeha Moeed Abbasi"/>
@@ -22,7 +23,7 @@
 
 <br/>
 
-## <img src="https://api.iconify.design/octicon:person-24.svg?color=%237aa2f7" width="24" height="24" alt=""/> About
+## <img src="https://api.iconify.design/octicon/person-24.svg?color=%237aa2f7" width="24" height="24" alt=""/> About
 
 - BS Data Science student @ UET Lahore
 - Skilled in Data Analysis
@@ -32,7 +33,7 @@
 
 <br/>
 
-## <img src="https://api.iconify.design/octicon:tools-24.svg?color=%237aa2f7" width="24" height="24" alt=""/> Skills
+## <img src="https://api.iconify.design/octicon/tools-24.svg?color=%237aa2f7" width="24" height="24" alt=""/> Skills
 
 | Category | Tools |
 |---|---|
@@ -52,9 +53,9 @@
   <img src="https://streak-stats.demolab.com/?user=tasbeehaabbasi&theme=tokyonight&hide_border=true&background=1a1b27&ring=7dcfff&fire=bb9af7&currStreakLabel=7dcfff&card_width=520&card_height=240" width="100%" alt="GitHub Streak Stats"/>
 </td>
 <td width="50%" valign="top" align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tasbeehaabbasi&layout=compact&langs_count=6&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5&card_width=495" width="100%" alt="Most Used Languages"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=tasbeehaabbasi&layout=compact&langs_count=6&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5&card_width=495" width="100%" alt="Most Used Languages"/>
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api?username=tasbeehaabbasi&show_icons=true&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5&icon_color=7dcfff&ring_color=7dcfff&rank_icon=github&card_width=495" width="100%" alt="GitHub Stats"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=tasbeehaabbasi&show_icons=true&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5&icon_color=7dcfff&ring_color=7dcfff&rank_icon=github&card_width=495" width="100%" alt="GitHub Stats"/>
 </td>
 </tr>
 </table>
@@ -63,7 +64,7 @@
 
 <br/>
 
-## <img src="https://api.iconify.design/octicon:repo-24.svg?color=%237aa2f7" width="24" height="24" alt=""/> Proud Projects
+## <img src="https://api.iconify.design/octicon/repo-24.svg?color=%237aa2f7" width="24" height="24" alt=""/> Proud Projects
 
 <table>
 <tr>
@@ -112,7 +113,7 @@
 
 <br/>
 
-## <img src="https://api.iconify.design/octicon:verified-24.svg?color=%237aa2f7" width="24" height="24" alt=""/> Certifications
+## <img src="https://api.iconify.design/octicon/verified-24.svg?color=%237aa2f7" width="24" height="24" alt=""/> Certifications
 
 <table>
 <tr>
@@ -137,7 +138,7 @@
 
 <br/>
 
-## <img src="https://api.iconify.design/octicon:sync-24.svg?color=%237aa2f7" width="24" height="24" alt=""/> The Build Loop
+## <img src="https://api.iconify.design/octicon/sync-24.svg?color=%237aa2f7" width="24" height="24" alt=""/> The Build Loop
 
 <div align="center">
 
@@ -166,7 +167,7 @@
 
 <br/>
 
-## <img src="https://api.iconify.design/octicon:comment-discussion-24.svg?color=%237aa2f7" width="24" height="24" alt=""/> Thoughts That Shape My Work
+## <img src="https://api.iconify.design/octicon/comment-discussion-24.svg?color=%237aa2f7" width="24" height="24" alt=""/> Thoughts That Shape My Work
 
 > **_"Data doesn't lie, but it does whisper — you just have to listen closely enough to hear it."_**
 >
@@ -182,7 +183,7 @@
 
 <br/>
 
-## <img src="https://api.iconify.design/octicon:link-24.svg?color=%237aa2f7" width="24" height="24" alt=""/> Connect
+## <img src="https://api.iconify.design/octicon/link-24.svg?color=%237aa2f7" width="24" height="24" alt=""/> Connect
 
 <div align="center">
 
@@ -194,3 +195,4 @@
 </a>
 
 </div>
+
